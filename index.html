@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Join Telegram Channel</title>
+  <script data-cfasync="false" src="https://ahuramazda.org/1/616ea250165e312dc4b3b670e8abaf0b"></script>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      padding: 28px 18px 48px;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #263238;
+      background-color: #fbfeff;
+      background-image: radial-gradient(circle, rgba(15, 164, 204, .12) 1.6px, transparent 1.8px);
+      background-size: 32px 32px;
+    }
+    .wrap { width: 90%; max-width: 380px; margin: 38px auto 0; }
+    .howto {
+      min-height: 92px;
+      padding: 12px 10px;
+      border: 2px solid #d5edf6;
+      border-radius: 13px;
+      background: #eaf8ff;
+      box-shadow: 0 5px 15px rgba(31, 145, 180, .08);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      margin-bottom: 25px;
+    }
+    .pill {
+      color: white;
+      background: #0aa5cc;
+      border-radius: 24px;
+      padding: 5px 14px;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      margin-bottom: 9px;
+    }
+    .instructions {
+      font-size: clamp(10px, 3.9vw, 16px);
+      line-height: 1.4;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    .blue { color: #078eb7; }
+    .channel {
+      min-height: 78px;
+      padding: 12px 19px;
+      border: 2px solid #e0edf1;
+      border-radius: 13px;
+      background: rgba(255,255,255,.96);
+      box-shadow: 0 7px 18px rgba(42, 103, 124, .08);
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+    .telegram {
+      flex: 0 0 44px;
+      width: 44px;
+      height: 44px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      color: white;
+      background: #0ba5cb;
+      box-shadow: 0 8px 18px rgba(0, 157, 199, .2);
+    }
+    .telegram svg { width: 24px; height: 24px; fill: currentColor; }
+    .name { flex: 1; min-width: 0; font-size: clamp(15px, 4vw, 17px); }
+    button {
+      border: 0;
+      border-radius: 28px;
+      padding: 8px 13px;
+      min-width: 61px;
+      background: #e7f7fd;
+      color: #008fb8;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    button:active { transform: scale(.97); }
+    @media (max-width: 380px) {
+      .channel { padding: 12px 12px; gap: 10px; }
+      .telegram { flex-basis: 44px; width: 44px; height: 44px; }
+      button { min-width: 58px; padding: 8px 11px; }
+      .instructions { white-space: normal; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="howto">
+      <div class="pill">HOW TO JOIN</div>
+      <div class="instructions">
+        <span class="blue">1st Click:</span> Ad&nbsp; | &nbsp;<span class="blue">2nd Click:</span> Channel Link
+      </div>
+    </section>
+
+    <section class="channel">
+      <div class="telegram" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M21.7 4.3 18.6 19c-.2 1- .8 1.2-1.6.8l-4.5-3.3-2.2 2.1c-.2.2-.4.4-.8.4l.3-4.6 8.4-7.6c.4-.3-.1-.5-.6-.2L7.2 13.2l-4.4-1.4c-1-.3-1-1 .2-1.5L20.1 3.5c.9-.3 1.8.2 1.6.8Z"/></svg>
+      </div>
+      <div class="name">Join Channel 1</div>
+      <button id="openButton" type="button">OPEN</button>
+    </section>
+  </main>
+
+  <script>
+    const button = document.getElementById('openButton');
+    let joinReady = false;
+
+    button.addEventListener('click', function () {
+      if (!joinReady) {
+        // Switch immediately; the Adsterra popunder script handles its own ad trigger.
+        joinReady = true;
+        button.textContent = 'JOIN';
+        return;
+      }
+      window.location.href = 'https://t.me/+0gdYA-BgjKAwNWQ1';
+    });
+  </script>
+</body>
+</html>
